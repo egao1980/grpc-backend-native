@@ -1,7 +1,7 @@
 (defsystem "grpc-backend-native"
   :version "0.1.0"
   :description "qitab/grpc (egao1980 fork) backend for grpc-protocol"
-  :author "egao1980"
+  :author "Nikolai Matiushev"
   :license "MIT"
   :depends-on ("grpc-protocol"
                #-win32 "grpc")
